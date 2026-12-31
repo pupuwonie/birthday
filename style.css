@@ -1,0 +1,79 @@
+@import url('https://fonts.cdnfonts.com/css/solerin-magica');
+@import url('https://fonts.cdnfonts.com/css/placepage');
+@import url('https://fonts.googleapis.com/css2?family=BJCree:wght@400;500;600;700&family=Cherry+Bomb+One&display=swap');
+
+html {
+    background-image: url("background.jpg");
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+}
+
+body {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    box-sizing: border-box;
+    overflow-wrap: break-word;
+}
+
+audio {
+    display: block;
+    margin: 0 auto;
+}
+p{
+    font-size: large;
+}
+
+.greeting{
+    font-family: "Cherry Bomb One", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    text-align: center;
+    font-size: 50px;
+    filter: drop-shadow( 0 3px #9a6fb0) drop-shadow( 2px 0 #9a6fb0) drop-shadow( 0 -1px #ffa9c2) drop-shadow( -1px 0 #9a6fb0) drop-shadow( 0 5px white) drop-shadow( 5px 0 white) drop-shadow( 0 -5px white) drop-shadow( -5px 0 white) drop-shadow(1px 1px 0 rgba(172,172,172,0.6)) drop-shadow(1px 1px 0 rgba(172,172,172,0.6)) drop-shadow( 0 0 2px #424242);
+    color: #8350c4;
+    padding: 50px;
+}
+
+.letter{
+    border-color: #8a2be2;
+    border-width: 2px;
+    border-style: solid;
+    background-color: #776582;
+    opacity: .8;
+}
+
+.art{
+    max-width: 80%;
+    border-image:  url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFQAAABUCAYAAAAcaxDBAAACW0lEQVR4Xu2d0VHDMBBEcQNUQBX0XwNVUEEagO+cM9nZ2bVsyOMvSFqfnvbOssdjb2/j7/b1/TP/9+z3++fH5vR39R3tR32Pjm/q72C4Ez46YIAKAu6CAfTVgbqOcVM8ddjZ410+mzsAoM+XGKDlEgXQ1UDbKe6WmLSGro5fOnR1QCnAOX51/AA1V1BlGECPBro6Rcz51Lun852O3Tk0PUB6s6VOTAim8wXoAAzQsoXrQNP4puVngKo9Pb4ar87K7W2WdXP4UfAKmGpXQNJ2gKYEx3iAvhpQteJpkS/zXC5n11CAivuh7hICFKCuZ6L+h6f81bZNap+c7ksBKh7scE+yAAWoV+JUyWmfZKVD2wf0cKzvnc4XoOalqqqpAAXosWWAlC/zBShAywTKcjgUoGUCZTkcCtAygbIcDgVomUBZDocCtEygLIdDAVomUJbDoQAtEyjL4VCAlgmU5XAoQMsEynI4FKBlAmU5HArQMoGyHA79a0BnvO4Kqoe1yjx2cur47nxUvPJRHIB6L/oCKM+HqqS7b798ynvT2fdWNSvVn+PV44cqHjV+Hs9O+XTCagKpPkDbBIeecphaYDUehw4ClwPaDuhgw9r7VDeeuIYC9B45QMc+1K2Z9RqKQ4dD1cbXrSEKsKvX7p86UF2K19/bBNByDQEoQKOqMg30718m6F6KKroqAwGqCJpXVgAFqEnAvFmi1OOUb9cgFfDV2hXA3ZWSO6C9Mb4aQLVxV/HKGopDva/3AFRYzs3g5Z//USlzdrsL8PTvKZ0NTB0foIqQ2Q5QE5jqngL9BUXJJ8rSLpvgAAAAAElFTkSuQmCC') 28 /  28px / 0 round;
+    border-width:  28px;
+    border-style:  solid;
+    align-self: center;
+}
+
+.lyrics {
+    color: lightskyblue;
+    text-align: center;
+    font-style: italic;
+    font-weight: 200;
+    line-height: .5;
+    font-size: 15px;
+}
+
+.tracy{
+    font-family: "Placepage";
+    font-size: 100px;
+    margin-top: -30px;
+    margin-left: 25px;
+}
+
+.message{
+    font-size: 20px;
+    font-family: "BJCree";
+    font-weight: 400;
+    font-style: italic;
+    margin: 30px;
+}
